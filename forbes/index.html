@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Meher Saluja | Portfolio for Forbes Advisor</title>
+<meta name="description" content="Meher Roop Kaur, social media and growth marketer. Portfolio prepared for the Forbes Advisor Social Media Executive role.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E1116; --ink2:#3E4652; --mute:#5B6573; --line:#DCE3E9;
+  --blue:#285AEB; --pink:#D6249F; --sky:#BFE3F2; --card:rgba(255,255,255,.78);
+  --r:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#EAF5FA url(../bg-soft.webp) center/cover fixed;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+h1,h2,h3,h4{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-weight:600}
+.top .brand{font-family:Manrope,sans-serif;font-size:19px}
+.top .brand sup{font-size:9px}
+.top .for{font-size:13px;color:var(--mute);text-align:right}
+.card{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:var(--r);box-shadow:0 10px 40px rgba(40,90,235,.06)}
+section{padding:44px 0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15;margin-bottom:14px}
+.lede{font-size:17px;color:var(--ink2);max-width:760px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;align-items:center;padding:26px 0 30px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.04;margin:6px 0 16px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--ink2);margin:0 0 20px;max-width:560px}
+.hero img{width:100%;height:auto;border-radius:28px;display:block;box-shadow:0 20px 60px rgba(214,36,159,.12)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:500}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14.5px;text-decoration:none}
+.btn.p{background:var(--ink);color:#fff}
+.btn.s{background:#fff;color:var(--ink);border:1px solid var(--line)}
+
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.why .card{padding:24px}
+.why h3{font-size:19px;margin-bottom:8px}
+.why p{margin:0;color:var(--ink2);font-size:15px}
+.fit{margin-top:18px;padding:22px 24px}
+.fit table{width:100%;border-collapse:collapse;font-size:14.5px}
+.fit th,.fit td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.fit th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);font-weight:600}
+.fit td:first-child{font-weight:600;width:34%}
+
+/* spec */
+.spec-src{padding:18px 22px;margin:20px 0 22px;font-size:14.5px;color:var(--ink2)}
+.spec-src b{color:var(--ink)}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;padding:3px 9px;border-radius:6px;margin-right:6px}
+.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px}
+.slide{flex:0 0 280px;aspect-ratio:4/5;scroll-snap-align:start;border-radius:18px;padding:24px 22px;display:flex;flex-direction:column;justify-content:space-between;background:#FBF7F0;color:#141821;border:1px solid #EDE6DA;position:relative;overflow:hidden}
+.slide .n{font-size:11px;font-weight:600;color:#8A93A0;letter-spacing:.1em}
+.slide h4{font-size:23px;line-height:1.15}
+.slide p{font-size:14px;margin:0;color:#3E4652}
+.slide .hl{background:#FDF497;padding:0 4px}
+.slide.dark{background:#141821;color:#F5F1EA;border-color:#141821}
+.slide.dark p{color:#C9D3DB}
+.slide.dark .n{color:#8A93A0}
+.slide .bill{background:#fff;border:1px solid #E2E8EF;border-radius:12px;padding:12px 14px;font-size:13px}
+.slide .bill div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #E2E8EF}
+.slide .bill div:last-child{border:0}
+.slide .big{font-family:Manrope,sans-serif;font-size:44px;font-weight:800;line-height:1;color:var(--blue)}
+.slide .foot{font-size:10.5px;color:#8A93A0}
+.slide.dark .foot{color:#9AA3AE}
+.assets{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px}
+.asset{padding:22px 22px 18px}
+.asset h3{font-size:17px;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.asset .why-line{font-size:13px;color:var(--mute);margin-bottom:12px}
+.copy{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;white-space:pre-line;color:var(--ink)}
+.copy small{display:block;color:var(--mute);margin-top:8px;font-size:12px;white-space:normal}
+.script{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.script td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+.script td:first-child{color:var(--mute);white-space:nowrap;font-weight:600;width:62px}
+.wide{grid-column:1/-1}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kpi div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi b{display:block;font-family:Manrope,sans-serif;font-size:15px;margin-bottom:4px}
+.kpi span{font-size:13.5px;color:var(--ink2)}
+.check{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:14px}
+.check li{padding-left:24px;position:relative}
+.check li:before{content:"";position:absolute;left:0;top:4px;width:14px;height:14px;border-radius:4px;background:linear-gradient(135deg,var(--blue),var(--pink))}
+
+/* proof */
+.proof{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.case{padding:24px;display:flex;flex-direction:column;gap:12px}
+.case .meta{font-size:13px;color:var(--mute)}
+.case h3{font-size:21px}
+.case ul{margin:0;padding-left:18px;font-size:14.5px;color:var(--ink2)}
+.case ul li{margin:4px 0}
+.nums{display:flex;gap:10px;flex-wrap:wrap}
+.nums div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:110px}
+.nums b{display:block;font-family:Manrope,sans-serif;font-size:22px;line-height:1.1}
+.nums span{font-size:12px;color:var(--mute)}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.reels figure{margin:0}
+.reels video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#0E1116;display:block}
+.reels figcaption{font-size:12px;color:var(--mute);margin-top:6px;text-align:center}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+
+/* words */
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;align-items:start}
+.quotes img{width:100%;border-radius:16px;display:block;border:1px solid var(--line);background:#fff}
+.quotes .stack{display:grid;gap:16px}
+
+/* 90 */
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.plan .card{padding:22px}
+.plan b{font-family:Manrope,sans-serif;font-size:28px;background:linear-gradient(90deg,var(--blue),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.plan h3{font-size:17px;margin:4px 0 8px}
+.plan p{margin:0;font-size:14.5px;color:var(--ink2)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tools span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 11px;font-size:13.5px;font-weight:500}
+
+footer{background:#0E1116;color:#E2E8EF;margin-top:40px;padding:48px 0}
+footer h2{color:#fff}
+footer a{color:#7FD3F2}
+footer p{color:#9AA3AE}
+.disc{font-size:12px;color:#8A93A0;margin-top:22px}
+
+@media (max-width:860px){
+  .hero,.why,.assets,.proof,.quotes,.plan{grid-template-columns:1fr}
+  .hero img{max-width:420px}
+  .kpi{grid-template-columns:1fr}
+  .check{grid-template-columns:1fr}
+  .top .for{max-width:180px}
+  .fit td:first-child{width:auto}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Meher Roop Kaur<sup>TM</sup></div>
+    <div class="for">Portfolio for Forbes Advisor<br>Social Media Executive</div>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Paid + organic social</div>
+      <h1>I turn brands into <em>stories that sell.</em></h1>
+      <p>For Forbes Advisor, that means turning trusted money advice into posts people stop scrolling for, and paid campaigns that send them on to read.</p>
+      <ul class="chips">
+        <li>First marketing hire, social built from zero</li>
+        <li>65+ posts and Reels in 3 months</li>
+        <li>LinkedIn Campaign Manager + Meta Ads Manager</li>
+        <li>Reels scripted, shot and edited myself</li>
+        <li>Compliance-first background</li>
+      </ul>
+      <div class="btns">
+        <a class="btn p" href="#spec">See my Forbes Advisor spec work</a>
+        <a class="btn s" href="https://www.linkedin.com/in/mehersaluja/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn s" href="mailto:meherkaur95@gmail.com">Email me</a>
+      </div>
+    </div>
+    <img src="../meher2-still.webp" alt="Illustrated portrait of Meher at her laptop" width="1312" height="1199">
+  </div>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="eyebrow">Why Forbes Advisor, why now</div>
+    <h2>Search can't carry a publisher alone anymore. Social has to.</h2>
+    <p class="lede">Google's 2024 site-reputation crackdown and AI Overviews changed the deal for every publisher that lived on search traffic. That puts social in a bigger job: build an audience Forbes Advisor owns, and buy traffic that pays back. This role sits right there, and so does my experience.</p>
+    <div class="why">
+      <div class="card">
+        <h3>The content is already strong</h3>
+        <p>Forbes Advisor India publishes exactly the kind of evergreen money content that travels on social: credit cards, loans, insurance, gold rates, mutual funds. The work is packaging it per platform without losing accuracy.</p>
+      </div>
+      <div class="card">
+        <h3>The scoreboard is clear</h3>
+        <p>Impressions and engagement for reach, CTR, CPC and traffic for what actually lands on the site. I've run both sides: organic content calendars and paid campaigns judged on cost and click-through.</p>
+      </div>
+    </div>
+    <div class="card fit">
+      <table>
+        <tr><th>What the role asks</th><th>Where I've done it</th></tr>
+        <tr><td>Paid and organic social campaigns</td><td>Aqqrue: owned paid, organic and creator channels end to end as the first marketing hire. FNOR: ran A/B-tested Meta campaigns.</td></tr>
+        <tr><td>Meta Ads Manager and LinkedIn Campaign Manager</td><td>Meta at Aqqrue (US geo-targeting, ₹2.5-3K/day), FNOR and my own store. LinkedIn ads at every funnel stage at Aqqrue, where LinkedIn became the top lead source.</td></tr>
+        <tr><td>Copy and creative per platform</td><td>65+ posts and Reels in 3 months, written natively for LinkedIn and Instagram. Spec work for six platforms below.</td></tr>
+        <tr><td>Graphics, carousels, Reels and simple motion</td><td>Canva, Premiere Pro, After Effects, CapCut and Edits. Reels below were scripted, shot and edited by me.</td></tr>
+        <tr><td>Turning articles and research into posts</td><td>I've decoded 100+ brands and startups into posts and teardowns. See the article-to-six-assets spec below.</td></tr>
+        <tr><td>Sponsored work within partner and compliance rules</td><td>6 months at a regulatory consultancy: 35+ global submissions (FDA, EMA, PMDA) at 100% compliance. Plus creator collaborations briefed and approved at Aqqrue.</td></tr>
+        <tr><td>Metrics and reporting</td><td>Weekly content, campaign and creator dashboards at Aqqrue; SKU, channel and spend dashboards tied to Shopify revenue at FNOR.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- SPEC -->
+  <section id="spec">
+    <div class="eyebrow">Spec work for this role</div>
+    <h2>One Forbes Advisor India article. Six platform-native assets.</h2>
+    <p class="lede">This is the core of the job as I read it: take an editorial piece, keep every claim accurate, and make it native to each platform, organic and paid.</p>
+    <div class="card spec-src">
+      <span class="tag">Source</span> <b>Forbes Advisor India credit card guides:</b>
+      <a href="https://www.forbes.com/advisor/in/credit-card/how-much-should-you-pay-on-your-credit-card/" target="_blank" rel="noopener">How Much Should You Pay On Your Credit Card?</a> and
+      <a href="https://www.forbes.com/advisor/in/credit-card/what-is-credit-card/" target="_blank" rel="noopener">What Is A Credit Card</a>.
+      Every number in the assets comes from those two pieces: minimum due of about 5% of the bill, up to 50 days interest-free when the full balance is paid, and 1.5% to 4% a month on what rolls over.
+    </div>
+
+    <h3 style="font-size:19px;margin:6px 0 10px">1. Instagram carousel (4:5) <span style="font-weight:500;font-size:13px;color:var(--mute)">scroll sideways for all 5 slides →</span></h3>
+    <div class="carousel" aria-label="Instagram carousel spec">
+      <div class="slide dark">
+        <div class="n">01 / 05</div>
+        <h4>Paying the "minimum due" doesn't make your bill smaller.<br><br>It makes it more expensive.</h4>
+        <div class="foot">Swipe to see why →</div>
+      </div>
+      <div class="slide">
+        <div class="n">02 / 05</div>
+        <div>
+          <h4 style="margin-bottom:14px">Every statement has two numbers</h4>
+          <div class="bill">
+            <div><span>Total amount due</span><b>Everything you spent</b></div>
+            <div><span>Minimum amount due</span><b>About 5% of it</b></div>
+          </div>
+        </div>
+        <p>The minimum only keeps your card active and avoids a default mark.</p>
+      </div>
+      <div class="slide">
+        <div class="n">03 / 05</div>
+        <div><div class="big">50 days</div><h4 style="margin-top:8px">interest-free, at most</h4></div>
+        <p>That window only works if you pay the <span class="hl">total amount due</span> by the due date.</p>
+      </div>
+      <div class="slide">
+        <div class="n">04 / 05</div>
+        <div><div class="big">1.5-4%</div><h4 style="margin-top:8px">a month on whatever rolls over</h4></div>
+        <p>Pay only the minimum and the rest is carried forward at that rate. Your new purchases can lose their interest-free days too.</p>
+      </div>
+      <div class="slide dark">
+        <div class="n">05 / 05</div>
+        <h4>Rule of thumb: pay the total.<br><br>Can't? Pay as much above the minimum as you can, and pause new spends till it's cleared.</h4>
+        <div class="foot">Full guide: link in bio. Rates vary by card, so check your card's terms. Educational content, not financial advice.</div>
+      </div>
+    </div>
+
+    <div class="assets">
+      <div class="card asset">
+        <h3>2. Reel / Short, 25 seconds</h3>
+        <div class="why-line">Talking head plus statement close-ups, captions burned in. Hook states the claim in the first second.</div>
+        <table class="script">
+          <tr><td>0-2s</td><td><b>On screen:</b> "Paying the minimum due?"<br><b>VO:</b> "Your credit card bill has two numbers, and the smaller one is the expensive one."</td></tr>
+          <tr><td>2-8s</td><td><b>VO:</b> "Total due is everything you spent. Minimum due is about 5% of it. It just keeps the card active."</td></tr>
+          <tr><td>8-15s</td><td><b>VO:</b> "Pay the total, and purchases can stay interest-free for up to 50 days. Pay the minimum, and the rest rolls over at 1.5 to 4% a month."</td></tr>
+          <tr><td>15-21s</td><td><b>On screen:</b> "1.5-4% a month = 18-48% a year"<br><b>VO:</b> "That's 18 to 48% a year, on money you thought you'd already handled."</td></tr>
+          <tr><td>21-25s</td><td><b>VO:</b> "Full breakdown from Forbes Advisor India, link in bio. Save this before your next bill."</td></tr>
+        </table>
+      </div>
+      <div class="card asset">
+        <h3>3. LinkedIn post</h3>
+        <div class="why-line">Professional audience, so lead with the misunderstanding, not the fear.</div>
+        <div class="copy">Most people read "minimum amount due" as a smaller bill.
+
+It's actually a loan, at 1.5% to 4% a month.
+
+Your card statement shows two numbers:
+→ Total amount due: everything you spent
+→ Minimum amount due: about 5% of it
+
+Pay the total and purchases can be interest-free for up to 50 days.
+Pay only the minimum and the rest rolls over, and new purchases can lose their interest-free days too.
+
+The full guide from Forbes Advisor India walks through the payment cycle date by date. Link in the first comment.<small>Link in first comment to protect reach. Image: slide 02 of the carousel.</small></div>
+      </div>
+      <div class="card asset">
+        <h3>4. X post</h3>
+        <div class="why-line">One sharp line plus a number. The thread does the explaining.</div>
+        <div class="copy">Your credit card bill has two numbers. The smaller one is the expensive one.
+
+Minimum due ≈ 5% of the bill.
+What's left rolls over at 1.5-4% a month.
+
+How to keep your interest-free days ↓<small>Reply 1: carousel slides 02-04 as images. Reply 2: link to the guide.</small></div>
+      </div>
+      <div class="card asset">
+        <h3>5. Reddit (r/CreditCardsIndia)</h3>
+        <div class="why-line">Reddit punishes brand-speak. Value first, plain disclosure, link only at the end.</div>
+        <div class="copy"><b>Title:</b> PSA for new cardholders: "minimum amount due" is not a smaller bill. Here's how the interest-free window actually works.
+
+<b>Body:</b> Saw a few posts this week asking if paying the minimum is "fine". Short version from how Indian cards generally work:
+1. Pay the total amount due by the due date: purchases can be interest-free for up to ~50 days.
+2. Pay only the minimum (usually ~5%): the rest is carried forward at roughly 1.5-4% a month, and new spends can lose the interest-free period.
+3. Exact rates differ by card, so check your card's terms document.
+
+Disclosure: I work on social at Forbes Advisor. The full guide with a date-by-date example is here if useful: [link]<small>Check subreddit rules on links first; post as a person, answer every comment.</small></div>
+      </div>
+      <div class="card asset wide">
+        <h3>6. Meta paid ad (Facebook + Instagram)</h3>
+        <div class="why-line">Objective: traffic to the guide, optimised for landing page views. Three hooks tested against one landing page.</div>
+        <div class="assets" style="margin-top:0">
+          <div class="copy"><b>Primary text (hook A, money):</b> Paying only the minimum due? The rest of your bill rolls over at 1.5-4% a month. Here's how to keep your interest-free days.
+<b>Hook B, myth:</b> "Minimum due" sounds like a smaller bill. It isn't.
+<b>Hook C, how-to:</b> Get up to 50 interest-free days on your credit card. One rule.
+
+<b>Headline:</b> Minimum due vs total due, explained
+<b>Description:</b> Free guide · Forbes Advisor India
+<b>CTA:</b> Learn more
+<b>Creative:</b> carousel above vs. 15s cut of the Reel</div>
+          <div>
+            <div class="kpi">
+              <div><b>Organic</b><span>Saves and shares (carousels), 3-sec hold and completion (Reels), profile visits, link clicks</span></div>
+              <div><b>Paid</b><span>Link CTR, CPC, cost per landing page view, and impressions frequency</span></div>
+              <div><b>On site</b><span>Engaged sessions, scroll depth on the guide, partner click-outs</span></div>
+            </div>
+            <p style="font-size:13.5px;color:var(--ink2);margin:12px 0 0">Read after 3-4 days: kill any hook below the account's median link CTR, move budget to the winner, then test a new hook against it.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card asset wide">
+        <h3>Compliance checklist I'd run before anything ships</h3>
+        <div class="why-line">Finance content gets judged on accuracy first. Same discipline I used on FDA and EMA submissions.</div>
+        <ul class="check">
+          <li>Every number traces to the source article, with the date checked</li>
+          <li>Ranges stay ranges ("1.5-4% a month"), never a single promised figure</li>
+          <li>"Rates vary by card, check your card's terms" on every asset</li>
+          <li>No guaranteed savings or outcome language</li>
+          <li>Sponsored posts: partner-approved copy only, "Paid partnership" label on Meta</li>
+          <li>Issuer names, offers and T&amp;Cs exactly as the partner agreement allows</li>
+          <li>Educational framing, not personal financial advice</li>
+          <li>Final check against platform ad policies for financial services</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section id="proof">
+    <div class="eyebrow">Proof I've done this</div>
+    <h2>Work that maps to this role</h2>
+    <div class="proof">
+      <article class="card case">
+        <div class="meta">Aqqrue · AI-native accounting for US CPA firms · Bengaluru · Apr-Jul 2026</div>
+        <h3>First marketing hire. Social built from zero.</h3>
+        <div class="nums">
+          <div><b>65+</b><span>posts and Reels, 3 months</span></div>
+          <div><b>#1</b><span>lead source: LinkedIn ads</span></div>
+          <div><b>100 → 10</b><span>creators contacted → collabs</span></div>
+        </div>
+        <ul>
+          <li>Planned a full-funnel content calendar and published to a brand-new account</li>
+          <li>Ran LinkedIn Campaign Manager ads at every funnel stage, Meta Ads Manager for US geo-targeting (₹2.5-3K/day), plus Google Demand Gen and Search</li>
+          <li>Built creatives from competitor ad teardowns; tracked impressions, engagement, CTR and CPC weekly to scale, hold or cut</li>
+          <li>Scripted, shot and edited Reels in batched shoots</li>
+        </ul>
+        <div class="reels">
+          <figure><video controls preload="none" playsinline poster="../reel-tofu.webp" src="../reel-tofu.mp4"></video><figcaption>Top of funnel</figcaption></figure>
+          <figure><video controls preload="none" playsinline poster="../reel-mofu.webp" src="../reel-mofu.mp4"></video><figcaption>Middle of funnel</figcaption></figure>
+          <figure><video controls preload="none" playsinline poster="../reel-bofu.webp" src="../reel-bofu.mp4"></video><figcaption>Bottom of funnel</figcaption></figure>
+        </div>
+      </article>
+      <article class="card case">
+        <div class="meta">FNOR · VC-backed luxury streetwear D2C · Gurugram · Jan-Jun 2025</div>
+        <h3>Meta ads, drops and a community that talked back.</h3>
+        <div class="nums">
+          <div><b>~₹10K</b><span>a day at festive peaks</span></div>
+          <div><b>~1.5x</b><span>ROAS on Meta</span></div>
+          <div><b>70+</b><span>media placements and creator shoutouts</span></div>
+        </div>
+        <ul>
+          <li>Ran A/B-tested Meta campaigns at ₹1-2K/day, scaling around Diwali and Black Friday</li>
+          <li>Timed social and paid rollouts to each product drop, across design, production, creative and ops</li>
+          <li>Turned DMs, comments, reviews and returns into the next creative briefs</li>
+        </ul>
+        <div class="pics">
+          <img src="../photo-fnor-1.webp" alt="FNOR campaign creative">
+          <img src="../photo-fnor-2.webp" alt="FNOR product drop creative">
+        </div>
+      </article>
+      <article class="card case">
+        <div class="meta">CAVO · my own D2C store · 2025</div>
+        <h3>₹1.5L+ in 60 days on Meta ads.</h3>
+        <ul>
+          <li>Ran the whole loop myself: creative testing, Meta ads, organic Instagram and festive pop-ups</li>
+          <li>A Cozy Bear collaboration brought in ₹55K in one day</li>
+        </ul>
+      </article>
+      <article class="card case">
+        <div class="meta">AdVitals · launched Dec 2026</div>
+        <h3>A Meta ads ROAS diagnostic tool I built.</h3>
+        <ul>
+          <li>Built for founders and marketers to check their Meta ad performance; launched publicly on LinkedIn</li>
+          <li><a href="https://advital.online" target="_blank" rel="noopener">advital.online</a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- WORDS -->
+  <section id="words">
+    <div class="eyebrow">In their words</div>
+    <h2>What the founders I worked for said</h2>
+    <div class="quotes">
+      <img src="../review-surya.webp" alt="LinkedIn post by Aqqrue co-founder Surya Suresh about hiring Meher">
+      <div class="stack">
+        <img src="../review-jugal.webp" alt="LinkedIn recommendation from Aqqrue founder Jugal Choksi">
+        <img src="../review-sirjan.webp" alt="LinkedIn recommendation from FNOR co-founder Sirjan Saluja">
+      </div>
+    </div>
+  </section>
+
+  <!-- 90 DAYS -->
+  <section id="plan">
+    <div class="eyebrow">If I join</div>
+    <h2>My first 90 days</h2>
+    <div class="plan">
+      <div class="card"><b>30</b><h3>Learn the rules, then the numbers</h3><p>Editorial calendar, brand voice and partner compliance rules first. Audit the last 90 days of posts and ads by format, and set up one weekly report: reach, engagement, CTR, CPC, traffic.</p></div>
+      <div class="card"><b>60</b><h3>Build the repurposing system</h3><p>Every priority article ships as a carousel, a Reel, a LinkedIn post and an X post within a set turnaround. Test three hook styles in paid against the same landing page.</p></div>
+      <div class="card"><b>90</b><h3>Scale what works</h3><p>Shift effort to the formats that win on saves and CTR, write a sponsored-campaign checklist for faster partner approvals, and share a what-worked review with editorial and commercial.</p></div>
+    </div>
+    <div class="tools">
+      <span>Meta Ads Manager</span><span>LinkedIn Campaign Manager</span><span>Google Ads</span><span>GA4</span><span>Canva</span><span>Premiere Pro</span><span>After Effects</span><span>CapCut</span><span>Edits</span><span>n8n</span>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <h2>Let's talk.</h2>
+    <p>I'd love to show you how I'd run Forbes Advisor's social. MBA (Masters' Union, 2025-27), based in India, available for a remote role.</p>
+    <p><a href="mailto:meherkaur95@gmail.com">meherkaur95@gmail.com</a> · <a href="https://www.linkedin.com/in/mehersaluja/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../">Full portfolio</a></p>
+    <p class="disc">Spec work made for this application only. Not affiliated with or endorsed by Forbes or Forbes Advisor. Figures in the spec assets are taken from the linked Forbes Advisor India articles.</p>
+  </div>
+</footer>
+</body>
+</html>
